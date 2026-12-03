@@ -49,7 +49,6 @@ func Run() {
 	}
 	f = bytes.TrimRight(f, "\r\n")
 
-	//part 2
 	part1(f)
 
 	part2(f)
